@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24160f">
+  <meta name="description" content="Кофейня «Кружево» в центре Вологды на Ленина, 15. Кофе на вологодском молоке, свежая выпечка и зимний чай с клюквой. Ежедневно с 8 до 21.">
+  <title>Кружево — кофейня в центре Вологды</title>
+  <link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-6 10-8 12-2-2-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="call" viewBox="0 0 24 24"><path d="M5 2h3l2.2 5.3L7.8 10a15 15 0 0 0 6.2 6.2l2.7-2.4L22 16v3c0 2-1.6 3.2-3.6 2.9A20.3 20.3 0 0 1 2.1 5.6C1.8 3.6 3 2 5 2Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cup" viewBox="0 0 26 26"><path d="M3 10h16v3c0 4.5-3 7-6.5 7h-3C6 20 3 17.5 3 13Zm16 .5h2.5a3 3 0 0 1 0 6H18M1.5 23H21M6 7c1.7-2.2-1.5-2.5 0-5m5 5c1.7-2.2-1.5-2.5 0-5m5 5c1.7-2.2-1.5-2.5 0-5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="enlarge" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M7 10.5h7m-3.5-3.5v7"/></symbol>
+    <symbol id="snow" viewBox="0 0 40 40"><path id="ray" d="M20 1v38M15 5l5 5 5-5M15 35l5-5 5 5M18 14l2 2 2-2M18 26l2-2 2 2"/><use href="#ray" transform="rotate(60 20 20)"/><use href="#ray" transform="rotate(120 20 20)"/></symbol>
+  </svg>
+
+  <a class="skip" href="#about">Перейти к содержанию</a>
+  <main>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="scenes" aria-hidden="true">
+        <img class="scene current" src="assets/hero.jpg" width="1672" height="941" alt="" fetchpriority="high">
+        <img class="scene" src="assets/pastry.jpg" width="1672" height="941" alt="" fetchpriority="low">
+        <img class="scene" src="assets/tea.jpg" width="1672" height="941" alt="" fetchpriority="low">
+      </div>
+      <header class="top wrap">
+        <a href="#home" class="brand" aria-label="Кружево — главная">
+          <img class="rosette" src="assets/flower.svg" alt="">
+          <img class="brand-text" src="assets/wordmark.svg" alt="Кружево">
+        </a>
+        <nav id="navigation" aria-label="Основное меню">
+          <a href="#about">О кофейне</a>
+          <a href="#menu">Меню</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="phone" href="tel:+78172001526" aria-label="Позвонить по номеру +7 8172 00-15-26">
+          <svg class="icon" aria-hidden="true"><use href="#call"/></svg><span>+7 (8172) 00-15-26</span>
+        </a>
+        <button type="button" class="burger" aria-controls="navigation" aria-expanded="false" aria-label="Открыть навигацию">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <div class="hero-copy wrap">
+        <p class="eyebrow">Кофейня в центре Вологды</p>
+        <h1 id="name"><img src="assets/wordmark.svg" alt="Кружево"></h1>
+        <p id="lead" aria-live="polite" aria-atomic="true">Варим кофе на вологодском молоке, печём ватрушки с брусникой и ждём вас в гости.</p>
+        <a class="action hero-action" href="#menu"><svg class="icon" aria-hidden="true"><use href="#cup"/></svg>Смотреть меню</a>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="essentials">
+          <a href="#contacts"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>ул. Ленина, 15</a>
+          <span><svg class="icon" aria-hidden="true"><use href="#time"/></svg>Ежедневно с 8:00 до 21:00</span>
+        </div>
+        <div class="switcher" role="group" aria-label="Слайды кофейни">
+          <button type="button" class="round prev" aria-label="Предыдущий слайд"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <div class="dots">
+            <button type="button" aria-label="Кофе" aria-pressed="true"></button>
+            <button type="button" aria-label="Выпечка" aria-pressed="false"></button>
+            <button type="button" aria-label="Чай" aria-pressed="false"></button>
+          </div>
+          <button type="button" class="round next" aria-label="Следующий слайд"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="paper block" aria-labelledby="about-title">
+      <div class="wrap story">
+        <img class="room-photo" src="assets/room.jpg" width="1536" height="1024" alt="Зал с деревянной стойкой, тёплыми светильниками и кружевными занавесками у окна">
+        <div class="story-copy">
+          <h2 class="flourish" id="about-title">О кофейне</h2>
+          <p>Мы открыли «Кружево» в 2026 году на улице Ленина, 15. Первой вещью, которую мы принесли в пустой зал, была кружевная салфетка. Положили её на подоконник, поставили две чашки и сразу поняли, где будет первый столик.</p>
+          <p>Теперь узоры можно найти на занавесках, на фарфоре и даже в молочной пенке. По утрам у нас пахнет сдобой и кардамоном, а у окна по-прежнему стоит столик на двоих.</p>
+          <div class="winter">
+            <svg class="icon" aria-hidden="true"><use href="#snow"/></svg>
+            <p><strong>Вологда — Новогодняя столица России 2027</strong>После прогулки по Кремлёвской площади загляните погреться. Будем рады и вологжанам, и гостям города!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu block" id="menu" aria-labelledby="menu-title">
+      <div class="wrap menu-layout">
+        <div>
+          <h2 class="flourish" id="menu-title">Меню</h2>
+          <div class="tabs" role="tablist" aria-label="Категории меню">
+            <button type="button" role="tab" id="coffee-tab" aria-controls="coffee" aria-selected="true">Кофе</button>
+            <button type="button" role="tab" id="pastry-tab" aria-controls="pastry" aria-selected="false" tabindex="-1">Выпечка</button>
+            <button type="button" role="tab" id="tea-tab" aria-controls="tea" aria-selected="false" tabindex="-1">Чай и какао</button>
+          </div>
+          <div class="menu-list" role="tabpanel" id="coffee" aria-labelledby="coffee-tab" tabindex="0">
+            <dl>
+              <div><dt>Вологодский раф <small>300 мл</small></dt><dd>320 ₽</dd></div>
+              <div><dt>Капучино <small>250 мл</small></dt><dd>220 ₽</dd></div>
+              <div><dt>Латте с кардамоном <small>300 мл</small></dt><dd>280 ₽</dd></div>
+              <div><dt>Флэт уайт <small>200 мл</small></dt><dd>250 ₽</dd></div>
+              <div><dt>Эспрессо <small>35 мл</small></dt><dd>140 ₽</dd></div>
+            </dl>
+            <p>Для нашего рафа взбиваем эспрессо с вологодскими сливками, мёдом и щепоткой ванили.</p>
+          </div>
+          <div class="menu-list" role="tabpanel" id="pastry" aria-labelledby="pastry-tab" tabindex="0" hidden>
+            <dl>
+              <div><dt>Ватрушка с брусникой <small>140 г</small></dt><dd>190 ₽</dd></div>
+              <div><dt>Слойка с яблоком <small>110 г</small></dt><dd>170 ₽</dd></div>
+              <div><dt>Булочка с корицей <small>120 г</small></dt><dd>180 ₽</dd></div>
+              <div><dt>Круассан на сливочном масле <small>85 г</small></dt><dd>160 ₽</dd></div>
+              <div><dt>Сочень с творогом <small>100 г</small></dt><dd>150 ₽</dd></div>
+            </dl>
+            <p>Ватрушки печём небольшими партиями. На нежный творог кладём ложку брусники, чтобы в каждой было немного кислинки.</p>
+          </div>
+          <div class="menu-list" role="tabpanel" id="tea" aria-labelledby="tea-tab" tabindex="0" hidden>
+            <dl>
+              <div><dt>Зимний чай с клюквой <small>350 мл</small></dt><dd>260 ₽</dd></div>
+              <div><dt>Иван-чай с мятой <small>450 мл</small></dt><dd>230 ₽</dd></div>
+              <div><dt>Облепиха и мёд <small>350 мл</small></dt><dd>250 ₽</dd></div>
+              <div><dt>Чёрный чай с чабрецом <small>450 мл</small></dt><dd>220 ₽</dd></div>
+              <div><dt>Какао со сливками <small>300 мл</small></dt><dd>240 ₽</dd></div>
+            </dl>
+            <p>В зимний чай добавляем размятую клюкву, дольку апельсина и веточку розмарина. Мёд подаём отдельно.</p>
+          </div>
+        </div>
+        <img class="menu-photo" src="assets/barista.jpg" width="1254" height="1254" loading="lazy" alt="Бариста рисует молоком листок на поверхности кофе">
+      </div>
+    </section>
+
+    <section class="block" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 class="centered" id="gallery-title">Галерея</h2>
+        <div class="grid">
+          <button type="button"><img loading="lazy" src="assets/lace.jpg" alt="Вологодское кружево и деревянные коклюшки"></button>
+          <button type="button"><img loading="lazy" src="assets/pastry.jpg" alt="Ватрушка с творогом и брусникой"></button>
+          <button type="button"><img loading="lazy" src="assets/tea.jpg" alt="Зимний чай с клюквой и апельсином"></button>
+          <button type="button"><img loading="lazy" src="assets/hero.jpg" alt="Капучино в фарфоре с рельефным узором"></button>
+          <button type="button"><img loading="lazy" src="assets/winter-evening.webp" alt="Зимний город в свете фар"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact block" id="contacts" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div class="location">
+          <h2 class="flourish" id="contact-title">Контакты</h2>
+          <address>
+            <a href="https://yandex.ru/maps/?text=Вологда%2C%20улица%20Ленина%2C%2015" target="_blank" rel="noopener noreferrer" class="address-link">
+              <svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span>Вологда, ул. Ленина, 15<small>Открыть в Яндекс Картах</small></span>
+            </a>
+            <p><svg class="icon" aria-hidden="true"><use href="#time"/></svg>Ежедневно с 8:00 до 21:00</p>
+            <a href="tel:+78172001526"><svg class="icon" aria-hidden="true"><use href="#call"/></svg>+7 (8172) 00-15-26</a>
+            <a href="mailto:hello@kruzhevo.example"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>hello@kruzhevo.example</a>
+          </address>
+        </div>
+        <form action="mailto:hello@kruzhevo.example" method="post" enctype="text/plain">
+          <h3>Напишите нам</h3>
+          <div class="field-pair">
+            <label>Имя<input name="name" autocomplete="name" type="text" required maxlength="70" placeholder="Ваше имя"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email" placeholder="name@example.ru" maxlength="120"></label>
+          </div>
+          <label>Сообщение<textarea name="message" rows="3" required maxlength="1000" placeholder="Что вы хотели бы узнать?"></textarea></label>
+          <div class="compose">
+            <button type="submit" class="action"><svg aria-hidden="true" class="icon"><use href="#mail"/></svg>Написать письмо</button>
+            <p>Отправка через ваше почтовое приложение.</p>
+          </div>
+          <div class="prepared" hidden>
+            <p role="status">Письмо подготовлено. Если почтовое приложение не открылось, скопируйте текст и отправьте его на наш email.</p>
+            <button type="button" class="copy">Скопировать текст</button>
+            <textarea class="fallback" aria-label="Текст письма для копирования" readonly hidden></textarea>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a href="#home" class="brand" aria-label="Кружево — в начало страницы">
+        <img class="rosette" src="assets/flower.svg" alt="">
+        <img class="brand-text" src="assets/wordmark.svg" alt="Кружево">
+      </a>
+      <small>© 2026 Кофейня «Кружево»</small>
+      <div class="social">
+        <span>Поделиться адресом</span>
+        <a class="round" href="https://vk.com/share.php?url=https%3A%2F%2Fyandex.ru%2Fmaps%2F%3Ftext%3D%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0%252C%2520%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%252C%252015" aria-label="Поделиться адресом во ВКонтакте" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h3.6c.6 0 .8.4 1 1C8 10 9.6 12 10.4 12c.5 0 .6-.4.6-1.3V7.9c-.1-1.6-.9-1.8-.9-2.4 0-.3.2-.5.6-.5H15v6c0 .7.2.9.4.9.5 0 2.4-2.3 3.9-6 .1-.5.5-.9 1.1-.9h3c1 0 .6.9.3 1.6-1 2.2-2.3 4.1-3.7 5.8-.4.6-.5.9 0 1.4 1.5 1.5 3 3 3.8 4.3.4.7.1 1.3-.6 1.3h-3.6c-.7 0-1-.5-2.3-1.9-1.1-1.2-1.8-1.6-2.1-1.6-.3 0-.4.3-.4.9v1.7c0 .6-.3.9-1.6.9-3.6 0-6.4-2-8.6-5.3C3 11.7 1.4 8.3 1.1 6c-.1-.6.1-1 .9-1Z"/></svg>
+        </a>
+        <a class="round" href="https://t.me/share/url?url=https%3A%2F%2Fyandex.ru%2Fmaps%2F%3Ftext%3D%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0%252C%2520%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%252C%252015&amp;text=Кофейня%20«Кружево»" aria-label="Поделиться адресом в Telegram" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11.2C8.6 8.3 13 6.4 20.6 3.5c1.2-.5 2 .3 1.7 2l-3.2 15c-.3 1.5-1.1 1.6-2.2.9l-5.8-4.3-2.8 2.7c-.3.3-.5.5-1 .5l.5-6.1L19 6.8c.5-.4 0-.6-.6-.3L5.5 13.9l-4.6-1.5c-1-.4-.8-.8 1.1-1.2Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog aria-label="Просмотр галереи">
+    <button class="round close" type="button" aria-label="Закрыть галерею" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <figure>
+      <img class="large-photo" alt="">
+      <figcaption aria-live="polite"></figcaption>
+    </figure>
+    <button class="round prev" type="button" aria-label="Предыдущее изображение"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+    <button class="round next" type="button" aria-label="Следующее изображение"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+  </dialog>
+</body>
+</html>
